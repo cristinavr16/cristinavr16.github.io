@@ -1,1 +1,1 @@
-export const env={"PUBLIC_API_BASE":"http://localhost:3000/api","PUBLIC_CHECKO":"","PUBLIC_INSPECTIFY_VERSION":"0.2.14"}
+export const env={"PUBLIC_API_BASE":"http://localhost:3000/api","PUBLIC_CHECKO":"","PUBLIC_INSPECTIFY_VERSION":"undefined"}
